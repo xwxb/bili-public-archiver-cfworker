@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "cloudflare": {
+      "source": "cloudflare/skills",
+      "sourceType": "github",
+      "computedHash": "b1025860ad52bd7183307d21858cad3a811b5bde454b7977ad2f664002956c4b"
+    }
+  }
+}

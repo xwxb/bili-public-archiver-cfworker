@@ -1,0 +1,15 @@
+name = "bili-archiver"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+VMID = ""  # 此处直接填 b站 uid
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bili-LCHistory"
+database_id = "xx" # Replace with actual ID after creation
+
+[triggers]
+# 点赞频率更高的可以考虑每天同步多次
+crons = ["33 2 * * *"] # every midnight 2:33
